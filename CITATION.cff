@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: >-
+  This software is an unofficial prototype implementation of methods from the article below.
+  If you use it, please cite the article.
+title: "Circadian Age Prototype"
+type: software
+authors:
+  - alias: resace3
+repository-code: "https://github.com/resace3/circadian-age-prototype"
+preferred-citation:
+  type: article
+  title: "Longitudinal digital phenotyping of activity rhythms and biological aging using commercial wearables"
+  authors:
+    - given-names: Jinjoo
+      family-names: Shim
+    - given-names: Jukka-Pekka
+      family-names: Onnela
+  journal: "Nature Communications"
+  volume: 17
+  year: 2026
+  doi: "10.1038/s41467-026-76147-6"
+  url: "https://doi.org/10.1038/s41467-026-76147-6"
